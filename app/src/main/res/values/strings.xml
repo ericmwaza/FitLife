@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FitLife</string>
+    <string name="tab_food">Food</string>
+    <string name="tab_workouts">Workouts</string>
+    <string name="tab_meal_prep">Meal Prep</string>
+</resources>
